@@ -11,10 +11,10 @@
         }
     ],
     "require": {
-        "php":                      "^8.4 || ^8.5",
+        "php":                      "^8.4 || ^8.5 || ^8.6",
         "ext-json":                 "*",
         "matomo/device-detector":   "~6.5",
-        "phpoffice/phpspreadsheet": ">=5.10.0",
+        "phpoffice/phpspreadsheet": ">=5.11.0",
         "symfony/http-foundation":  ">=8.1.11"
     },
     "require-dev": {
